@@ -1,6 +1,14 @@
 # 🧠 Smart Complaint Intelligence
 ### NLP-Based Customer Complaint Classification, Sentiment Analysis & Priority Triage System
 
+## 🌐 Live Demo
+
+🚀 **Try the application:** https://adityaraul-smart-complaint-intelligence-app-zk0why.streamlit.app/
+
+Hosted on Streamlit Community Cloud.
+
+---
+
 ## 📌 Project Overview
 
 **Smart Complaint Intelligence** is a Python-based customer support complaint analysis application developed using Streamlit and Natural Language Processing (NLP) techniques.
