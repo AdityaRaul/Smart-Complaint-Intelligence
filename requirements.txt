@@ -1,0 +1,5 @@
+nltk
+pandas
+plotly
+streamlit
+openpyxl
